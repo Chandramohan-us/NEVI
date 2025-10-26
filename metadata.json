@@ -1,0 +1,5 @@
+{
+  "name": "NIVE expense tracker",
+  "description": "A smart expense tracker that uses the Gemini API to analyze your spending habits and provide personalized insights to help you save money.",
+  "requestFramePermissions": []
+}
